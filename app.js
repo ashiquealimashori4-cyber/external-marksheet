@@ -38,32 +38,44 @@ document.write(`
 
 <table border="1" cellpadding="10" cellspacing="0">
 <tr>
+ <th>S.no</th>
     <th>Subject</th>
+     <th>Pass mark</th>
     <th>Obtained Marks</th>
     <th>Total Marks</th>
 </tr>
 <tr>
+ <th>1</th>
     <th>Physics</th>
+    <td>50</td>
     <td>${num1}</td>
     <td>100</td>
 </tr>
 <tr>
+ <th>2</th>
     <th>Math</th>
+     <td>30</td>
     <td>${num2}</td>
     <td>75</td>
 </tr>
 <tr>
+ <th>3</th>
     <th>Chemistry</th>
+ <td>30</td>
     <td>${num3}</td>
     <td>75</td>
 </tr>
 <tr>
+ <th>4</th>
     <th>English</th>
+     <td>35</td>
     <td>${num4}</td>
     <td>85</td>
 </tr>
 <tr>
+ <th>5</th>
     <th>Biology</th>
+     <td>35</td>
     <td>${num5}</td>
     <td>85</td>
 </tr>
